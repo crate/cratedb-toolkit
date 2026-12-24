@@ -274,7 +274,7 @@ optional-dependencies.testing = [
   "pytest<10",
   "pytest-cov<8",
   "pytest-mock<4",
-  "testcontainers[cratedb]>=4.15,<4.16",
+  "testcontainers[cratedb]>=4.15,<4.17",
 ]
 urls.Changelog = "https://github.com/crate/cratedb-toolkit/blob/main/CHANGES.md"
 urls.Documentation = "https://cratedb-toolkit.readthedocs.io/"
