@@ -257,7 +257,7 @@ optional-dependencies.test = [
   "azure-storage-blob<12.32",                   # Testcontainers: "ContainerClient" has no attribute "_format_url"
   "boto3",
   "cratedb-toolkit[testing]",
-  "httpx<0.29",
+  "httpx<0.30",
   "ipywidgets<9",
   "markdown-it-py<5",
   "pueblo[dataframe,notebook,testing]>=0.0.11",
